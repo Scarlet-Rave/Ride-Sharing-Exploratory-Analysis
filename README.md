@@ -69,7 +69,7 @@ The first version was an R script that checked for missing values and drew five 
 
 ## Project structure
 
-| To change | Go to |
+| Section | File Location |
 | --- | --- |
 | Colours and layout | `css/app.css` |
 | Sample rides and reading CSV files | `js/data.js` |
