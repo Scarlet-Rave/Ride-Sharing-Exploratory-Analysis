@@ -82,7 +82,7 @@ $('main').addEventListener('click', e => DO[e.target.closest('[data-do]')?.datas
 const renderMore = () => { $('v-more').innerHTML = `<h1>More</h1>
   <div class="box"><h2>How to read the dots</h2><p>Every dot is one ride. When you choose another question, the same dots move to their new place.</p><p>The app shows what goes together in the data. It does not prove that one thing causes another.</p></div>
   <div class="box"><h2>About the sample</h2><p>The 650 rides, the city and the prices are made up. Simple rules created them, such as higher fares in rush hour, so the patterns are there on purpose. They say nothing about real passengers.</p><div class="acts"><button class="plain" data-do="reset">Reset sample data</button></div></div>
-  <div class="box"><h2>About this project</h2><p>Improved version, built in 2026. The original was an Undergraduate group project completed in 2025.</p><p><a href="https://github.com/Scarlet-Rave/Ride-Sharing-Exploratory-Analysis">See the code on GitHub</a></p></div>`; };
+  <div class="box"><h2>About this project</h2><p>Improved version, built in 2026. The original was an Undergraduate group project completed in March 2025.</p><p><a href="https://github.com/Scarlet-Rave/Ride-Sharing-Exploratory-Analysis">See the code on GitHub</a></p></div>`; };
 
 /* ---- pages ---- */
 const PAGES = { explore: ['', renderExplore], check: ['Data check', renderCheck], data: ['My data', renderData], more: ['More', renderMore] };

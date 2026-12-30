@@ -8,7 +8,7 @@ No installation or account is required, and your files stay in your browser.
 
 Choose a question and the dots move into a new chart, with the answer in one or two sentences. The website opens with 650 made-up rides, so you can try it immediately.
 
-> Improved version, built in 2026. The original was an Undergraduate group project completed in 2025.
+> Improved version, built in 2026. The original was an Undergraduate group project completed in March 2025.
 
 ## Screenshots
 
