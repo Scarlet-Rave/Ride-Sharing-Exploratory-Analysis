@@ -1,0 +1,18 @@
+{
+  "name": "ride-sharing-exploratory-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Explores ride-sharing data as moving dots, in the browser",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/rules.test.js",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
